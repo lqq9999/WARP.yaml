@@ -2962,6 +2962,8 @@ function renderVpnGateProxy(node) {
     lines.push(`    ping-restart: ${pingRestart}`);
     lines.push(`    handshake-timeout: ${VPNGATE_HANDSHAKE_TIMEOUT}`);
     lines.push("    udp: true");
+lines.push("    remote-dns-resolve: true");
+lines.push("    dns: [1.1.1.1, 8.8.8.8]");
     lines.push(`    dialer-proxy: ${JSON.stringify(VPNGATE_DIALER_PROXY)}`);
     return `\n${lines.join("\n")}`;
 }
